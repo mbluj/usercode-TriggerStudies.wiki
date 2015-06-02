@@ -5,7 +5,7 @@
 ### Table of content
 1. [Installation recipe](https://github.com/mbluj/usercode-TriggerStudies/wiki#installation-recipe)
 1. [Usage](https://github.com/mbluj/usercode-TriggerStudies/wiki#usage)
-  2. [Production of trigger trees](https://github.com/mbluj/usercode-TriggerStudies/wiki#production-of-trigger trees)
+  2. [Production of trigger trees](https://github.com/mbluj/usercode-TriggerStudies/wiki#production-of-trigger-trees)
   2. [Trigger efficiency from trigger trees](https://github.com/mbluj/usercode-TriggerStudies/wiki#trigger-efficiency-from-trigger-trees)
 
 ### Installation recipe
