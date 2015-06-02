@@ -2,6 +2,12 @@
 
 **usercode-TriggerStudies** is a set of light tools to measure efficiency of tau triggers with [MiniAOD](https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookMiniAOD) samples. More details on strategy of the measurement can be found in these slides: [Tag-and-probe trigger validation: methods and tools](https://indico.cern.ch/event/396223/contribution/6/material/slides/0.pdf)
 
+### Table of content
+1. [Installation recipe](https://github.com/mbluj/usercode-TriggerStudies/wiki#installation-recipe)
+1. [Usage](https://github.com/mbluj/usercode-TriggerStudies/wiki#usage)
+  2. [Production of trigger trees](https://github.com/mbluj/usercode-TriggerStudies/wiki#production-of-trigger trees)
+  2. [Trigger efficiency from trigger trees](https://github.com/mbluj/usercode-TriggerStudies/wiki#trigger-efficiency-from-trigger-trees)
+
 ### Installation recipe
 An up-to-date installation recipe should always present in **README.md** file. It should look more or less like this  
  1. Installation of CMSSW release  
