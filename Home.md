@@ -6,6 +6,7 @@
 1. [Installation recipe](https://github.com/mbluj/usercode-TriggerStudies/wiki#installation-recipe)
 1. [Usage](https://github.com/mbluj/usercode-TriggerStudies/wiki#usage)
   2. [Production of trigger trees](https://github.com/mbluj/usercode-TriggerStudies/wiki#production-of-trigger-trees)
+  2. [Production of trigger trees with Crab](https://github.com/mbluj/usercode-TriggerStudies/wiki#crab-tools)
   2. [Trigger efficiency from trigger trees](https://github.com/mbluj/usercode-TriggerStudies/wiki#trigger-efficiency-from-trigger-trees)
 
 ### Installation recipe
@@ -107,6 +108,9 @@ Both description of the module and content of trigger tree is analogous to the o
  1. For a muon leg, produced with `MiniAODMuMuTriggerAnalyzer`  module with Z->mumu events tagged by a muon at both online and offline.
 An example configuration is present in `test/miniAODMuMuTriggerAnalyzer_cfg.py` file.  
 Both description of the module and content of trigger tree is analogous to the one for mu+tau.  
+
+#### Crab tools
+An example configuration to produce trigger trees at Grid with Crab2 present in `test/prod` directory.   
 
 #### Trigger efficiency from trigger trees   
 TODO: Description should be added
