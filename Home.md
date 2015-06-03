@@ -113,4 +113,14 @@ Both description of the module and content of trigger tree is analogous to the o
 An example configuration to produce trigger trees at Grid with Crab2 present in `test/prod` directory.   
 
 #### Trigger efficiency from trigger trees   
-TODO: Description should be added
+Efficiency is computed using a macro reading information from trigger trees in following steps:   
+  1. Requirements of a good tag-and-probe event are checked   
+  * Tag trigger(s) are fired, i.e. hltTagTriggerName>0 && hltLastTagTriggerFilter>0    
+  * Tag and probe pass selections    
+  1. Denominator is defined, i.e. number of probes (as a function of Pt or eta or phi in several bins of eta)
+  1. Nominator is defined, i.e. denominator && set of probed trigger filters: hltProbTriggerFilter1>X && ltProbTriggerFilter2>X, etc. where X is required Pt threshold (X=0 corresponds with nominal threshold of a given filter, but it can be tighten)   
+    2. Note: Additional requirement for matching L1extra object can be added by, l1Object>X, where X is required Pt threshold  (there is not nominal value here). This requirement is needed for efficiency of electron leg as used L1seed in monitoring trigger is looser than seed in an actual e+tau trigger.   
+  1. Efficiency = Nominator/Denominator is plotted and fitted.    
+An example of simplistic plotting macro for a tau leg with the mu+tau pairs is `test/effTau.C`. This macro is compiled by `scam b` and can be executed by `$CMSSW_BASE/test/effTau`.   
+**TODO:** This part of the package still requires development: e.g. macros for other tag-probe pairs, better fit functions (CB error function), unbinned fitting.   
+
